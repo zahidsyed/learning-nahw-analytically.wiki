@@ -1,1 +1,1 @@
-Please see the Wiki PDF in the latest release.
+Please see the Wiki PDF in the [latest release, found here.](https://github.com/zahidsyed/learning-nahw-analytically/releases)
